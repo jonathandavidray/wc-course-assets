@@ -35,6 +35,14 @@ High-ticket line: anything at or above $[amount] is always my call.
 A details doc, a call booking link, or a checkout link:
 The link:
 I opened it in a private window and it works without logging in or an app: yes / no
+Where the price shows up in it (the bottom, the top, not in it, only on the call):
+
+## When someone says yes
+Where they go to pay or start (checkout link, payment link, I send an invoice, we book a call):
+The link, if there is one:
+
+## Lead stages
+Do I track lead stages? (Meta Business Suite stages, a CRM, a spreadsheet, or no)
 
 ## Free give (optional)
 What it is:

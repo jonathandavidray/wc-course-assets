@@ -18,6 +18,8 @@ Lines in [brackets] get filled from the profile or the thread. If the profile do
 
 The this-or-that question is easier to answer than an open one, and either answer tells you something. Build both options from what the coach actually helps with.
 
+**When the coach's floor has a must-have** (certified, already coaching, has a business), the open question can check it. Keep it neutral, with no "still" or "yet": "Are you certified already, or in training?"
+
 **When they only replied to an ad and said nothing,** there's no detail to use yet. Thank them for reaching out and go straight to the this-or-that.
 
 **When they asked a real question,** answer it first, plainly, from the profile. Then the this-or-that. A warm hello on top of a dodged question reads as a sales move.
@@ -77,13 +79,16 @@ Adjust "a paid program" to what the offer actually is: paid coaching, a paid gro
 
 ## Invite
 
-Only after they say yes to the permission ask.
+Only after they say yes to the permission ask, or when they ask the price first.
+
+**When they ask the price before the ladder has run,** send the details now (below), then keep going with one ladder question in the same reply. Holding the details doesn't make them qualified. They stay at Intake until the ladder shows they're a fit.
 
 **A details doc:**
 ```
 It's called [offer name]
 [link]
-Have a read and let me know if you're in or if you've got questions. I'll leave the chat open
+Have a read and let me know if you're in or if you've got questions
+I'll leave the chat open
 ```
 
 **A call:**
@@ -95,15 +100,21 @@ Grab whatever time works and I'll see you there
 
 **A checkout link:** send it the same way, with one line on what happens right after they buy.
 
-**They asked the price first:**
+**They asked the price first.** Say exactly where the price is, using what the profile says about the doc. If the profile doesn't say, ask the coach before you send it.
 ```
 It's all in here, price is at the bottom
 [link]
-Have a read and let me know if you're in or if you've got questions. I'll leave the chat open
+Have a read and let me know if you're in or if you've got questions
+I'll leave the chat open
 ```
 
+### Confirm or bump?
+Two different moves. Pick by what the coach sent last.
+
+**Confirm** when the coach's last send was a link (the details, the call, the checkout) and it's been about a day of quiet. **Bump** when the coach's last send was a ladder question and it's gone unanswered for most of a day.
+
 ### Confirm
-A day of quiet after the link. Confirm the step, don't ask for an opinion.
+Confirm the step, don't ask for an opinion.
 
 ```
 [Did you get through the doc ok?]
@@ -112,7 +123,7 @@ A day of quiet after the link. Confirm the step, don't ask for an opinion.
 Better still, lead with something real from their life first, if they shared one, then the confirm.
 
 ### The bump
-Unanswered for most of a day:
+A ladder question unanswered for most of a day:
 
 ```
 Bumping this up in case it got buried
@@ -123,7 +134,7 @@ No guilt. No re-pitch. No "just checking in."
 ### Land it
 Every thread ends in a yes, a no or a not now.
 
-**Yes.** Hand off to whatever the profile says comes next. Tag Qualified or Converted.
+**Yes.** Send them where the profile says a yes goes: the checkout link, the payment link, the invoice or the call. If the profile doesn't say, ask the coach. Tag Converted once they've paid.
 
 **No.** Thank them and mean it. No counter, no "are you sure." Tag Lost.
 

@@ -35,6 +35,8 @@ Use the coach's own floor from the profile first. These patterns show up in almo
 
 A fundraiser link in their bio. "I've been really sick." "I just lost my job." "Money's really tight right now." Don't pitch, and don't draft the next rung. Flag it to the coach with what you saw. The coach decides whether to answer as a person, offer the free give, or let it rest.
 
+If they also say earning more would cost them benefits, the section below wins, and the free give is off the table.
+
 ---
 
 ## The benefits ceiling is never an objection

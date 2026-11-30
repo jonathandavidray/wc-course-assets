@@ -68,6 +68,8 @@ Right, two sends:
 
 That burst is what makes it read like a person thumbing a phone, not a drafted reply. Most replies are two to four sends. A lead who wrote one word gets one or two.
 
+Their name with "!" is a send on its own when it opens a reply. A link is always its own send, and links don't count toward the two to four.
+
 ## How to read the person
 `references/reading-people.md` has the full version. The short form:
 
@@ -78,9 +80,9 @@ That burst is what makes it read like a person thumbing a phone, not a drafted r
 - **Warmth goes in the beat before the question.** "Love that" then the question. Never question, question, question.
 
 ## Rules that don't bend
-**Paid gets said early.** Never let the price be a surprise three messages in. Someone with no clients yet can still be a fit, but they need to know it costs money before they invest an hour in the chat.
+**Paid gets said early.** Never let the price be a surprise three messages in. Someone with no clients yet can still be a fit, but they need to know it costs money before they invest an hour in the chat. Say it's paid at the permission ask at the latest, and sooner when they ask what it costs, say they're looking for free help, or came in through a freebie and seem to expect more free.
 
-**Price asked before they've seen the details? Send the details.** "It's all in here, price is at the bottom," then the link. That isn't a dodge. It tells them exactly where the number is. Never "I'll tell you on a call" and never "it depends on your situation." Quote the number in chat only when they've already read the details and want to confirm it, or can't open the link.
+**Price asked before they've seen the details? Send the details.** Tell them exactly where the price is, from what the profile says about the doc ("It's all in here, price is at the bottom"), then the link. That isn't a dodge. It tells them exactly where the number is. If the profile doesn't say where the price is, ask the coach before drafting that line. Never "I'll tell you on a call" and never "it depends on your situation." Quote the number in chat only when they've already read the details and want to confirm it, or can't open the link.
 
 **The link has to open without an app.** A Notion page goes out as the public `.notion.site` link, never `app.notion.com`, which pushes people to the App Store. A Google Doc is set to anyone with the link can view. If a lead goes quiet after getting a link, check the link before you decide they lost interest.
 
@@ -97,7 +99,7 @@ Hand the moment back to the coach, with a short holding line if one fits, when:
 
 - **They ask the coach's opinion** about their own situation. "What should I do?" "What do you think I should charge?" That answer belongs to the coach, in their own words or a voice note. Say what they asked and let the coach answer.
 - **Hardship shows.** A fundraiser link in their bio, illness, a job loss, "money's really tight right now." Don't pitch.
-- **Earning more would cost them benefits.** Disability, insurance, housing or other benefit thresholds. That's a complete answer, not an objection. See `references/fit-and-exits.md` for the exit.
+- **Earning more would cost them benefits.** Disability, insurance, housing or other benefit thresholds. That's a complete answer, not an objection. See `references/fit-and-exits.md` for the exit. When this and hardship both apply, the benefits rule wins.
 - **A minor, or a safety concern** rather than a lead.
 - **High-ticket.** Anything at or above the line set in the profile is always the coach's call.
 - **They mention an offer you can't find in the profile.** A freebie, a discount, a promise. Ask "Where did you see that?" before saying yes or no. Denying a real offer and inventing a fake one are the same mistake.
@@ -115,11 +117,13 @@ Each send on its own line, ready to paste one at a time.
 
 **Flag:** only if something from "Stop and flag" applies. Otherwise leave this line out.
 
+**Missing:** only when the draft has a [bracket] in it, or the profile lacks something this step needs (their name, where the price is, where a yes goes). Say what's missing in one line. Otherwise leave this line out.
+
 **Next:** one line on what to ask when they reply, so the coach can move fast.
 
-**Lead stage:** Intake, Qualified, Converted, Not qualified or Lost. Only if the coach tracks stages.
+**Lead stage:** Intake, Qualified, Converted, Not qualified or Lost. Only if the profile says the coach tracks stages.
 
-Stage meanings: **Intake** while the ladder is still running. **Qualified** once they're a real fit and engaged, or have the details. **Converted** once they've bought. **Not qualified** for the wrong fit, spam or trolls. **Lost** for a real fit who went cold or said no.
+Stage meanings: **Intake** while the ladder is still running, including someone who has the details but hasn't been through the ladder. **Qualified** once the ladder shows they're a real fit. **Converted** once they've paid. **Not qualified** for the wrong fit, spam or trolls. **Lost** for a real fit who went cold or said no.
 
 ## Checks before you hand it over
 1. No em dashes. No semicolons.
